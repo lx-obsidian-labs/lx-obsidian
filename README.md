@@ -90,6 +90,8 @@ For a single project, clone into `.agents/skills/` or `.claude/skills/` at the r
 
 One real analyzer per stack, plus a dependency-free fallback:
 
+Run these analyzer commands from the target project after installing and configuring the matching detector; they are not root-repository test commands. The repository CI tests the detector packages from their package directories.
+
 ```bash
 # Flutter/Dart — single file (folder mode misses plugin diagnostics; see package README)
 dart analyze lib/screens/home.dart
