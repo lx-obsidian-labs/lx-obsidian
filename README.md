@@ -1,5 +1,7 @@
 # LX Obsidian
 
+**Documentation:** [Documentation index](docs/DOCS_INDEX.md)
+
 **UI taste for coding agents — so what they build looks commissioned, not generated.**
 
 Most anti-slop tooling fights the web's tells: the indigo accent, Inter, the three-card grid,
